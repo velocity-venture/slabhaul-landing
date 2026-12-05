@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SlabHaul: The Crappie Fishing Intelligence App</title>
-  <meta name="description" content="Real-time lake conditions, solunar forecasts, thermocline predictions, and attractor locations. The only fishing app built 100% for crappie fishermen.">
+  <meta name="description" content="Fish attractor maps, weather forecasts where available, and tools built for crappie anglers.">
   <meta name="keywords" content="crappie fishing app, crappie fishing, slab fishing, fish attractor locations, brush pile locations, thermocline fishing, spider rigging, crappie intelligence">
   <link rel="canonical" href="https://slabhaul.ai">
 
   <!-- Open Graph -->
   <meta property="og:title" content="SlabHaul: The Crappie Fishing Intelligence App">
-  <meta property="og:description" content="Real-time lake conditions, thermocline predictions, brush pile locations, and solunar forecasts. Built by crappie fishermen, for crappie fishermen.">
+  <meta property="og:description" content="Find published fish attractors, check available forecasts, and log your crappie trips.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://slabhaul.ai">
   <meta property="og:image" content="https://slabhaul.ai/assets/images/og-image.png">
@@ -41,14 +41,22 @@
     "url": "https://slabhaul.ai",
     "author": {
       "@type": "Organization",
-      "name": "Velocity Venture Holdings"
+      "name": "Velocity Venture Holdings, LLC"
     },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD",
-      "description": "Free during beta"
-    }
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "8.99",
+        "priceCurrency": "USD",
+        "description": "Monthly subscription with a 7-day free trial for eligible new subscribers. Auto-renews. Cancel anytime in the App Store or Google Play."
+      },
+      {
+        "@type": "Offer",
+        "price": "59.99",
+        "priceCurrency": "USD",
+        "description": "Yearly subscription with a 7-day free trial for eligible new subscribers. Auto-renews. Cancel anytime in the App Store or Google Play."
+      }
+    ]
   }
   </script>
 
@@ -128,8 +136,8 @@
         <a href="#pricing" class="text-sm text-stone-900/70 hover:text-copper transition-colors">Pricing</a>
         <a href="#faq" class="text-sm text-stone-900/70 hover:text-copper transition-colors">FAQ</a>
         <button id="nav-login-btn" @click="loginOpen = true" class="text-sm font-medium text-copper hover:text-copper-dark transition-colors">Log In</button>
-        <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="inline-flex items-center gap-2 bg-stone-900 text-stone-50 text-sm font-medium px-4 py-2 rounded-lg hover:bg-stone-800 transition-colors">
-          Join Android beta
+        <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="inline-flex items-center gap-2 bg-stone-900 text-stone-50 text-sm font-medium px-4 py-2 rounded-lg hover:bg-stone-800 transition-colors">
+          Coming soon to Google Play
         </a>
       </div>
       <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden p-2 text-stone-900">
@@ -144,7 +152,7 @@
       <a href="#pricing" @click="mobileMenuOpen = false" class="block text-sm text-stone-900/70">Pricing</a>
       <a href="#faq" @click="mobileMenuOpen = false" class="block text-sm text-stone-900/70">FAQ</a>
       <button @click="loginOpen = true; mobileMenuOpen = false" class="block text-sm font-medium text-copper">Log In</button>
-      <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="inline-flex items-center gap-2 bg-stone-900 text-stone-50 text-sm font-medium px-4 py-2 rounded-lg">Join Android beta</a>
+      <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="inline-flex items-center gap-2 bg-stone-900 text-stone-50 text-sm font-medium px-4 py-2 rounded-lg">Coming soon to Google Play</a>
     </div>
   </nav>
 
@@ -159,7 +167,7 @@
       <div class="max-w-3xl">
         <p class="fade-up text-copper-light font-medium text-sm tracking-widest uppercase mb-6">Built for Crappie Fishermen</p>
         <h1 class="fade-up font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-6">
-          The Only Fishing App Built for Crappie.
+          Fishing tools built for crappie.
         </h1>
         <p class="fade-up text-lg md:text-xl text-stone-50/80 max-w-xl mb-4 leading-relaxed">
           Real-time lake intelligence, brush pile maps, thermocline predictions, and solunar forecasts. Everything you need to find slabs, nothing you don't.
@@ -169,20 +177,20 @@
         </p>
 
         <div class="fade-up flex flex-wrap gap-4 mb-6">
-          <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
+          <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            Join Android beta
+            Coming soon to Google Play
           </a>
-          <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20TestFlight%20waitlist" class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm text-white font-medium px-6 py-3.5 rounded-xl hover:bg-white/20 transition-colors border border-white/20">
+          <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20the%20App%20Store" class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm text-white font-medium px-6 py-3.5 rounded-xl hover:bg-white/20 transition-colors border border-white/20">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.49c-.35-.55-.18-1.44-.18-1.44L13.83 12 3 1.95S2.83 1.06 3.18.51c.35-.55 1.01-.5 1.01-.5l13.39 7.72L13.83 12l3.75 4.27L4.19 23.99s-.66.05-1.01-.5zM20.16 10.51L17 8.7l-3.17 3.3 3.17 3.3 3.16-1.81c1.12-.65 1.12-1.69 0-2.98z"/></svg>
-            Join TestFlight waitlist
+            Coming soon to the App Store
           </a>
           <a href="https://slabhaulapp.com" class="inline-flex items-center gap-2 border-2 border-white/30 text-white font-medium px-6 py-3.5 rounded-xl hover:border-copper hover:text-copper transition-colors">
             Try Web App
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
           </a>
         </div>
-        <p class="fade-up text-stone-50/60 text-sm">Free during beta &middot; No credit card required</p>
+        <p class="fade-up text-stone-50/60 text-sm">7-day free trial &middot; $8.99/month or $59.99/year &middot; Cancel anytime</p>
       </div>
     </div>
   </section>
@@ -234,7 +242,7 @@
           </div>
           <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Attractor Map</h3>
           <p class="text-slate leading-relaxed text-sm">
-            GPS coordinates for brush piles, stake beds, PVC trees, and pallets. The spots the locals don't share, color-coded and filterable by type.
+            GPS coordinates for brush piles, stake beds, PVC trees, and pallets. Browse published locations and filter them by type.
           </p>
         </div>
 
@@ -303,7 +311,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
         <div>
           <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">Attractor Map</p>
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">The Spots the Locals Don't Share</h2>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">Find published fish attractors</h2>
           <p class="text-slate text-base leading-relaxed mb-8">
             Access GPS coordinates for fish attractors across multiple lakes, with data sourced directly from state wildlife agencies. Filter by type, get turn-by-turn navigation, and fish the structure that holds slabs.
           </p>
@@ -415,7 +423,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
         <div>
           <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">Thermocline Predictor</p>
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">Know Exactly Where They're Holding</h2>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">Estimate where to start</h2>
           <p class="text-slate text-base leading-relaxed mb-8">
             Our thermocline prediction model analyzes water temperature stratification to identify the exact depth zone where crappie are most likely concentrated. Stop wasting time fishing the wrong depth.
           </p>
@@ -557,226 +565,13 @@
   </section>
 
 
-  <!-- ============================== MORNING CRAPPIE REPORT ============================== -->
-  <section id="morning-report" class="py-24 md:py-32">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
-        <div>
-          <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">Daily Briefing</p>
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-4">The Morning Crappie Report</h2>
-          <p class="text-copper font-serif text-lg italic mb-6">Your daily crappie briefing. Read it or listen on the drive to the lake.</p>
-          <p class="text-slate text-base leading-relaxed mb-6">
-            Roadmap: a daily crappie briefing with lake conditions, bite forecasts, what is working this week, event news, and seasonal tips.
-          </p>
-          <p class="text-slate text-base leading-relaxed mb-8">
-            Prefer to read? The planned report will start with text in the app. Audio is on the roadmap for a later release.
-          </p>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Roadmap feature, not part of the current beta
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Text first, with audio planned later
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Voice narration is on the roadmap
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Lake conditions, bite forecasts, tournament news
-            </li>
-          </ul>
-        </div>
-
-        <!-- Audio player mockup -->
-        <div class="space-y-4">
-          <div class="bg-white rounded-2xl p-6 border border-stone-900/5 shadow-xl">
-            <div class="flex items-center gap-4 mb-5">
-              <img src="assets/images/photos/uncle-slab-avatar.png" alt="Uncle Slab avatar" class="w-14 h-14 rounded-xl object-cover shadow-md" loading="lazy">
-              <div>
-                <div class="text-xs text-copper font-medium uppercase tracking-wider">The Morning Crappie Report</div>
-                <div class="font-serif font-bold text-stone-900">Saturday Morning: Kentucky Lake</div>
-                <div class="text-slate text-xs mt-0.5">March 28, 2026 &middot; 17 min</div>
-              </div>
-            </div>
-
-            <!-- Progress bar -->
-            <div class="mb-4">
-              <div class="w-full h-1.5 bg-stone-100 rounded-full overflow-hidden">
-                <div class="h-full bg-copper rounded-full" style="width:35%"></div>
-              </div>
-              <div class="flex justify-between text-xs text-slate mt-1">
-                <span>5:42</span>
-                <span>17:08</span>
-              </div>
-            </div>
-
-            <!-- Controls -->
-            <div class="flex items-center justify-center gap-6">
-              <button class="text-slate hover:text-stone-900 transition-colors">
-                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-              </button>
-              <button class="w-12 h-12 bg-copper rounded-full flex items-center justify-center text-white shadow-lg hover:bg-copper-dark transition-colors">
-                <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </button>
-              <button class="text-slate hover:text-stone-900 transition-colors">
-                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.333-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.333-4z"/></svg>
-              </button>
-            </div>
-
-            <!-- Waveform visualization -->
-            <div class="audio-waveform justify-center mt-4">
-              <span style="animation-delay:0s;height:40%"></span>
-              <span style="animation-delay:0.1s;height:70%"></span>
-              <span style="animation-delay:0.2s;height:30%"></span>
-              <span style="animation-delay:0.3s;height:80%"></span>
-              <span style="animation-delay:0.15s;height:50%"></span>
-              <span style="animation-delay:0.25s;height:90%"></span>
-              <span style="animation-delay:0.35s;height:35%"></span>
-              <span style="animation-delay:0.05s;height:65%"></span>
-              <span style="animation-delay:0.4s;height:45%"></span>
-              <span style="animation-delay:0.12s;height:75%"></span>
-              <span style="animation-delay:0.22s;height:55%"></span>
-              <span style="animation-delay:0.32s;height:85%"></span>
-              <span style="animation-delay:0.08s;height:40%"></span>
-              <span style="animation-delay:0.18s;height:60%"></span>
-              <span style="animation-delay:0.28s;height:30%"></span>
-              <span style="animation-delay:0.38s;height:70%"></span>
-              <span style="animation-delay:0.02s;height:50%"></span>
-              <span style="animation-delay:0.16s;height:80%"></span>
-              <span style="animation-delay:0.26s;height:45%"></span>
-              <span style="animation-delay:0.36s;height:65%"></span>
-            </div>
-          </div>
-
-          <!-- Topics list -->
-          <div class="bg-white rounded-2xl p-5 border border-stone-900/5">
-            <div class="text-xs text-slate font-medium uppercase tracking-wider mb-3">Today's Topics</div>
-            <div class="space-y-2 text-sm">
-              <div class="flex items-center gap-2 text-stone-900"><span class="w-1.5 h-1.5 bg-copper rounded-full"></span> Kentucky Lake conditions &amp; water level update</div>
-              <div class="flex items-center gap-2 text-stone-900"><span class="w-1.5 h-1.5 bg-sage rounded-full"></span> Pre-spawn bite forecast for the weekend</div>
-              <div class="flex items-center gap-2 text-stone-900"><span class="w-1.5 h-1.5 bg-copper rounded-full"></span> What baits are producing this week</div>
-              <div class="flex items-center gap-2 text-stone-900"><span class="w-1.5 h-1.5 bg-sage rounded-full"></span> Crappie Masters tournament recap</div>
-              <div class="flex items-center gap-2 text-stone-900"><span class="w-1.5 h-1.5 bg-copper rounded-full"></span> Spring staging tips, depth and structure</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
 
   <!-- ============================== SMART FISHING JOURNAL ============================== -->
   <section id="smart-journal" class="py-24 md:py-32 bg-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
-        <!-- Journal mockup -->
-        <div class="space-y-4">
-          <div class="bg-stone-100 rounded-2xl p-6 border border-stone-900/5">
-            <div class="text-xs text-copper font-medium uppercase tracking-wider mb-4">New Catch Entry</div>
-
-            <!-- Auto-populated fields -->
-            <div class="space-y-3 mb-5">
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Location</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  Kentucky Lake: Big Sandy
-                </span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Water Temp</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  62&deg;F
-                </span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Weather</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  Partly Cloudy, 58&deg;F, 8 mph SSW
-                </span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Moon Phase</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  Waxing Gibbous 78%
-                </span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Barometric</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  30.12 in &uarr; Rising
-                </span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-stone-900/5">
-                <span class="text-sm text-slate">Time</span>
-                <span class="text-sm font-medium text-stone-900 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-sage" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  7:24 AM
-                </span>
-              </div>
-            </div>
-
-            <div class="bg-sage/10 rounded-xl px-4 py-2.5 text-xs text-sage font-medium mb-5 flex items-center gap-2">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              6 fields auto-populated from GPS &amp; sensors
-            </div>
-
-            <!-- Manual fields -->
-            <div class="space-y-3">
-              <div class="flex items-center justify-between py-2 border-b border-copper/20">
-                <span class="text-sm text-copper font-medium">Species</span>
-                <span class="text-sm text-slate italic">White Crappie</span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-copper/20">
-                <span class="text-sm text-copper font-medium">Size</span>
-                <span class="text-sm text-slate italic">14.5 in / 1.8 lb</span>
-              </div>
-              <div class="flex items-center justify-between py-2 border-b border-copper/20">
-                <span class="text-sm text-copper font-medium">Bait Used</span>
-                <span class="text-sm text-slate italic">Chartreuse tube jig, 1/16 oz</span>
-              </div>
-            </div>
-          </div>
-          <img src="assets/images/photos/crappie-catch-closeup.png" alt="Fisherman holding a beautiful white crappie in golden morning light" class="w-full h-48 object-cover rounded-2xl shadow-lg" loading="lazy">
-        </div>
-
-        <div>
-          <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">Smart Fishing Journal</p>
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-4">Your Catches. Your Patterns. Logged in Seconds.</h2>
-          <p class="text-slate text-base leading-relaxed mb-6">
-            Most fishing logs ask you to type everything. SlabHaul pre-populates what it already knows: GPS location, lake name, weather, barometric pressure, water temp, moon phase, and time. You just fill in the fish.
-          </p>
-          <p class="text-slate text-base leading-relaxed mb-8">
-            Over time, your journal builds a personal fishing history that reveals patterns you'd never see otherwise. Which moon phase produces your best days? What bait works best when the barometer is falling? Your data, your edge.
-          </p>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Auto-populates location, weather, moon, pressure, temp, time
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              You only add: species, size, bait, and optional photo
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Pattern analysis reveals your best conditions
-            </li>
-            <li class="flex items-start gap-3 text-sm text-stone-900">
-              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Log a catch in under 10 seconds on the water
-            </li>
-          </ul>
-        </div>
-      </div>
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="font-serif text-4xl font-bold text-stone-900 mb-4">Your catches, your patterns</h2>
+      <p class="text-slate text-lg">Log catches, record the bait you used, and see patterns across trips. Your journal stays on this device.</p>
     </div>
   </section>
 
@@ -797,7 +592,7 @@
           </div>
           <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Pick Your Lake</h3>
           <p class="text-slate">
-            85+ supported lakes with pre-loaded attractor data, water level gauges, and local conditions.
+            Choose a lake. Attractor and conditions coverage varies by water.
           </p>
         </div>
         <div class="fade-up text-center">
@@ -836,7 +631,7 @@
           Growing Lake Coverage
         </h2>
         <p class="fade-up text-slate text-lg">
-          Full attractor maps, water data, and local conditions. New lakes added regularly.
+          Explore lakes with published attractors and check what data is available for each water.
         </p>
       </div>
 
@@ -870,7 +665,7 @@
           </div>
         </div>
       </div>
-      <p class="fade-up text-center text-slate text-sm">New lakes added regularly based on community requests. <strong class="text-stone-900">85+ lakes</strong> currently supported with weather and water data.</p>
+      <p class="fade-up text-center text-slate text-sm">Attractor and gauge coverage varies by lake.</p>
     </div>
   </section>
 
@@ -923,60 +718,7 @@
 
 
   <!-- ============================== TESTIMONIALS ============================== -->
-  <section class="py-24 md:py-32">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-16">
-        <p class="fade-up text-copper font-medium text-sm tracking-widest uppercase mb-4">From the Water</p>
-        <h2 class="fade-up font-serif text-4xl md:text-5xl font-bold text-stone-900">
-          What Beta Testers Are Saying
-        </h2>
-      </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 stagger">
-        <div class="fade-up bg-white rounded-2xl p-8 border border-stone-900/5 relative">
-          <div class="font-serif text-5xl text-copper/20 absolute top-4 left-6 leading-none">&ldquo;</div>
-          <blockquote class="text-stone-900 text-sm leading-relaxed mb-6 pt-6">
-            Finally, an app that speaks crappie. Not bass, not walleye. Crappie. The thermocline feature alone is worth it.
-          </blockquote>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">BT</div>
-            <div>
-              <div class="text-stone-900 text-sm font-semibold">Beta Tester</div>
-              <div class="text-slate text-xs">Kentucky Lake, TN</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="fade-up bg-white rounded-2xl p-8 border border-stone-900/5 relative">
-          <div class="font-serif text-5xl text-copper/20 absolute top-4 left-6 leading-none">&ldquo;</div>
-          <blockquote class="text-stone-900 text-sm leading-relaxed mb-6 pt-6">
-            The attractor map is a game-changer. Found brush piles I've been driving over for years. Put us on a limit by 9 AM.
-          </blockquote>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">BT</div>
-            <div>
-              <div class="text-stone-900 text-sm font-semibold">Beta Tester</div>
-              <div class="text-slate text-xs">Reelfoot Lake, TN</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="fade-up bg-white rounded-2xl p-8 border border-stone-900/5 relative">
-          <div class="font-serif text-5xl text-copper/20 absolute top-4 left-6 leading-none">&ldquo;</div>
-          <blockquote class="text-stone-900 text-sm leading-relaxed mb-6 pt-6">
-            The spider rig calculator is something I didn't know I needed. Dialed in the right depth on my first drop. This app gets crappie fishing.
-          </blockquote>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">BT</div>
-            <div>
-              <div class="text-stone-900 text-sm font-semibold">Beta Tester</div>
-              <div class="text-slate text-xs">Horseshoe Lake, AR</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
 
   <!-- ============================== MULTI-PLATFORM ============================== -->
@@ -993,15 +735,15 @@
       </div>
 
       <div class="fade-up flex flex-wrap justify-center gap-6">
-        <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20TestFlight%20waitlist" class="card-hover inline-flex flex-col items-center gap-3 bg-stone-100 rounded-2xl px-10 py-8 border border-stone-900/5">
+        <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20the%20App%20Store" class="card-hover inline-flex flex-col items-center gap-3 bg-stone-100 rounded-2xl px-10 py-8 border border-stone-900/5">
           <svg class="w-10 h-10 text-stone-900" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           <span class="font-serif font-bold text-stone-900">iOS</span>
-          <span class="text-xs text-slate">TestFlight waitlist</span>
+          <span class="text-xs text-slate">Coming soon to the App Store</span>
         </a>
-        <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="card-hover inline-flex flex-col items-center gap-3 bg-stone-100 rounded-2xl px-10 py-8 border border-stone-900/5">
+        <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="card-hover inline-flex flex-col items-center gap-3 bg-stone-100 rounded-2xl px-10 py-8 border border-stone-900/5">
           <svg class="w-10 h-10 text-stone-900" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.49c-.35-.55-.18-1.44-.18-1.44L13.83 12 3 1.95S2.83 1.06 3.18.51c.35-.55 1.01-.5 1.01-.5l13.39 7.72L13.83 12l3.75 4.27L4.19 23.99s-.66.05-1.01-.5zM20.16 10.51L17 8.7l-3.17 3.3 3.17 3.3 3.16-1.81c1.12-.65 1.12-1.69 0-2.98z"/></svg>
           <span class="font-serif font-bold text-stone-900">Android</span>
-          <span class="text-xs text-slate">Android beta</span>
+          <span class="text-xs text-slate">Coming soon to Google Play</span>
         </a>
         <a href="https://slabhaulapp.com" class="card-hover inline-flex flex-col items-center gap-3 bg-stone-100 rounded-2xl px-10 py-8 border border-stone-900/5">
           <svg class="w-10 h-10 text-stone-900" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
@@ -1019,22 +761,31 @@
       <div class="text-center max-w-2xl mx-auto mb-10">
         <p class="fade-up text-copper font-medium text-sm tracking-widest uppercase mb-4">Pricing</p>
         <h2 class="fade-up font-serif text-4xl md:text-5xl font-bold text-stone-900 mb-6">
-          Free During Beta
+          Simple Pricing
         </h2>
-        <p class="fade-up text-slate text-lg">All beta testers get full access at no cost while we prepare paid launch.</p>
+        <p class="fade-up text-slate text-lg">Choose monthly or yearly. A 7-day free trial is available to eligible new subscribers.</p>
       </div>
 
       <div class="max-w-2xl mx-auto">
         <div class="fade-up card-hover bg-white rounded-2xl p-8 border border-stone-900/5 text-center">
-          <h3 class="font-serif text-2xl font-bold text-stone-900 mb-4">Beta Access</h3>
-          <p class="text-slate text-base mb-4">Free during beta. Founding Angler pricing coming soon.</p>
-          <p class="text-slate text-sm mb-8">No credit card required. Paid launch is deferred until after open beta.</p>
+          <div class="grid sm:grid-cols-2 gap-6 mb-6">
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-stone-900 mb-1">$8.99</h3>
+              <p class="text-slate text-sm">per month</p>
+            </div>
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-stone-900 mb-1">$59.99</h3>
+              <p class="text-slate text-sm">per year</p>
+            </div>
+          </div>
+          <p class="text-slate text-base mb-4">Eligible new subscribers can start with a 7-day free trial.</p>
+          <p class="text-slate text-sm mb-8">Subscriptions renew automatically until you cancel. Cancel anytime in the App Store or Google Play. See our <a href="/terms" class="text-copper hover:text-copper-dark">Terms of Service</a>.</p>
           <div class="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="inline-flex items-center justify-center bg-stone-900 text-stone-50 font-medium px-5 py-3 rounded-xl hover:bg-stone-800 transition-colors text-sm">
-              Join Android beta
+            <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="inline-flex items-center justify-center bg-stone-900 text-stone-50 font-medium px-5 py-3 rounded-xl hover:bg-stone-800 transition-colors text-sm">
+              Coming soon to Google Play
             </a>
-            <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20TestFlight%20waitlist" class="inline-flex items-center justify-center border border-stone-900/10 text-stone-900 font-medium px-5 py-3 rounded-xl hover:border-copper hover:text-copper transition-colors text-sm">
-              Join TestFlight waitlist
+            <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20the%20App%20Store" class="inline-flex items-center justify-center border border-stone-900/10 text-stone-900 font-medium px-5 py-3 rounded-xl hover:border-copper hover:text-copper transition-colors text-sm">
+              Coming soon to the App Store
             </a>
           </div>
         </div>
@@ -1094,7 +845,7 @@
             <svg :class="{ 'rotate-180': faqOpen === 4 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 4">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Uncle Slab is our AI fishing assistant. Think of him as the uncle who always knows more about crappie than everybody else at the ramp. Ask him about baits, techniques, conditions, or specific lakes and he'll give you a straight answer. Daily updates and voice narration are roadmap items.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Uncle Slab is our AI fishing assistant. Think of him as the uncle who always knows more about crappie than everybody else at the ramp. Ask him about baits, techniques, conditions, or specific lakes and he'll give you a straight answer. </p>
           </div>
         </div>
 
@@ -1105,7 +856,7 @@
             <svg :class="{ 'rotate-180': faqOpen === 5 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 5">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Android open beta is next. iOS is planned for TestFlight after Android is stable. The web app runs at slabhaulapp.com.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">SlabHaul is coming soon to the App Store and Google Play. The web app runs at slabhaulapp.com.</p>
           </div>
         </div>
 
@@ -1116,18 +867,18 @@
             <svg :class="{ 'rotate-180': faqOpen === 6 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 6">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Yes. Attractor locations, the knowledge base, and the spider rig calculator all work offline. Weather and water level data requires a connection to fetch the latest readings, but previously loaded data is cached on your device.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">The spider-rig calculator and local trip log work offline. Bundled attractor coverage varies by lake. Forecasts, live gauge data, and Uncle Slab need a connection.</p>
           </div>
         </div>
 
         <!-- FAQ 7 -->
         <div class="fade-up bg-stone-100 rounded-2xl border border-stone-900/5 overflow-hidden">
           <button @click="faqOpen === 7 ? faqOpen = null : faqOpen = 7" class="w-full flex items-center justify-between px-7 py-5 text-left">
-            <span class="font-serif font-bold text-stone-900">Is it free during beta?</span>
+            <span class="font-serif font-bold text-stone-900">How much does it cost?</span>
             <svg :class="{ 'rotate-180': faqOpen === 7 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 7">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Yes. All beta testers get full access at no cost. Free during beta. Founding Angler pricing coming soon.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">$8.99 per month or $59.99 per year, with a 7-day free trial. Your subscription renews automatically until you cancel. Cancel anytime in the App Store or Google Play.</p>
           </div>
         </div>
       </div>
@@ -1144,23 +895,23 @@
         Ready to Haul More Slabs?
       </h2>
       <p class="fade-up text-stone-50/70 text-lg mb-10 max-w-xl mx-auto">
-        Join crappie fishermen across the country who are fishing smarter with real-time lake intelligence.
+        Get ready for your next crappie trip with verified map data and practical fishing tools.
       </p>
       <div class="fade-up flex flex-wrap justify-center gap-4 mb-6">
-        <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
+        <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          Join Android beta
+          Coming soon to Google Play
         </a>
-        <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20TestFlight%20waitlist" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
+        <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20the%20App%20Store" class="inline-flex items-center gap-3 bg-copper text-white font-medium px-6 py-3.5 rounded-xl hover:bg-copper-dark transition-colors">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.49c-.35-.55-.18-1.44-.18-1.44L13.83 12 3 1.95S2.83 1.06 3.18.51c.35-.55 1.01-.5 1.01-.5l13.39 7.72L13.83 12l3.75 4.27L4.19 23.99s-.66.05-1.01-.5zM20.16 10.51L17 8.7l-3.17 3.3 3.17 3.3 3.16-1.81c1.12-.65 1.12-1.69 0-2.98z"/></svg>
-          Join TestFlight waitlist
+          Coming soon to the App Store
         </a>
         <a href="https://slabhaulapp.com" class="inline-flex items-center gap-2 border-2 border-stone-50/20 text-stone-50 font-medium px-6 py-3.5 rounded-xl hover:border-copper hover:text-copper transition-colors">
           Try Web App
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
       </div>
-      <p class="fade-up text-stone-50/50 text-sm">Free during beta &middot; Founding Angler pricing coming soon</p>
+      <p class="fade-up text-stone-50/50 text-sm">7-day free trial &middot; $8.99/month or $59.99/year &middot; Cancel anytime</p>
     </div>
   </section>
   </main>
@@ -1184,20 +935,20 @@
         </div>
         <div>
           <h4 class="text-xs uppercase tracking-widest text-stone-50/40 font-semibold mb-4">Download</h4>
-          <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Android beta</a>
-          <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20TestFlight%20waitlist" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">TestFlight waitlist</a>
+          <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Google Play (coming soon)</a>
+          <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20the%20App%20Store" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">App Store (coming soon)</a>
           <a href="https://slabhaulapp.com" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Web App</a>
         </div>
         <div>
           <h4 class="text-xs uppercase tracking-widest text-stone-50/40 font-semibold mb-4">Legal</h4>
-          <a href="/privacy.html" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Privacy Policy</a>
-          <a href="/terms.html" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Terms of Service</a>
+          <a href="/privacy" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Privacy Policy</a>
+          <a href="/terms" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Terms of Service</a>
           <a href="/delete-account" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Delete Account</a>
-          <a href="mailto:support@slabhaul.ai" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Contact</a>
+          <a href="/support" class="block text-sm text-stone-50/60 hover:text-stone-50 transition-colors py-1">Support</a>
         </div>
       </div>
       <div class="pt-8 border-t border-stone-50/5 text-center">
-        <p class="text-stone-50/30 text-xs">&copy; 2026 SlabHaul. A Velocity Venture Holdings product.</p>
+        <p class="text-stone-50/30 text-xs">&copy; 2026 SlabHaul. Sold by Velocity Venture Holdings, LLC, 1921 Tate Road, Drummonds, TN 38023.</p>
       </div>
     </div>
   </footer>
@@ -1255,7 +1006,7 @@
       </div>
 
       <div class="mt-6 text-center text-xs text-slate">
-        Don't have an account? <a href="mailto:support@slabhaul.ai?subject=SlabHaul%20Android%20beta" class="text-copper font-medium hover:text-copper-dark">Join Android beta</a>
+        New to SlabHaul? <a href="mailto:support@slabhaul.ai?subject=Tell%20me%20when%20SlabHaul%20is%20on%20Google%20Play" class="text-copper font-medium hover:text-copper-dark">Coming soon to the App Store and Google Play</a>
       </div>
     </div>
   </div>
