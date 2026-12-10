@@ -54,7 +54,7 @@
   <main class="content">
     <div class="container">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: November 27, 2026</p>
+      <p class="updated">Last updated: December 9, 2026</p>
 
       <p>SlabHaul is a crappie fishing app for iPhone and Android, plus this website. It is run by Velocity Venture Holdings, LLC ("we," "us," "our"). This policy explains what we collect, why we collect it, who we share it with, and how you can delete it.</p>
 
@@ -85,10 +85,10 @@
       <p>When community reports are enabled, other anglers see the bait, catch count, lake and general area you choose. They cannot see coordinates, your identity, or your private notes. We screen notes for coordinates and map links. You can sign in and view your private report.</p>
 
       <h2>Uncle Slab and other AI features</h2>
-      <p>Uncle Slab and every other AI feature in SlabHaul use two outside AI services. <strong>Groq</strong> answers. <strong>Cloudflare Workers AI</strong> is the backup and answers only when Groq is unavailable. We do not use any other AI service.</p>
+      <p>Uncle Slab and every other AI feature in SlabHaul use two outside AI services: <strong>Groq</strong> and <strong>Cloudflare Workers AI</strong>. Groq answers first. When Groq is busy or unavailable, Cloudflare Workers AI answers instead. We do not use any other AI service.</p>
       <ul>
         <li><strong>You choose first.</strong> Nothing is sent to Groq or Cloudflare until you allow it on a one-time consent screen that names both. You can withdraw consent any time in Profile. After that, nothing more is sent.</li>
-        <li><strong>What is sent.</strong> The same thing goes to Groq, or to Cloudflare when it is the backup. Your question and the recent messages in that conversation, plus context about the lake and current conditions. To personalize answers, your fishing profile and learned notes may also be sent. This is covered by the same one-time AI permission, which you can withdraw in Profile. If you ask for a trip summary, trip insights or a trip plan, the trip and catch details needed for that answer are sent. Your name, email and GPS location are not sent.</li>
+        <li><strong>What is sent.</strong> The same thing goes to whichever service answers, Groq or Cloudflare. Your question and the recent messages in that conversation, plus context about the lake and current conditions. To personalize answers, your fishing profile and learned notes may also be sent. This is covered by the same one-time AI permission, which you can withdraw in Profile. If you ask for a trip summary, trip insights or a trip plan, the trip and catch details needed for that answer are sent. Your name, email and GPS location are not sent.</li>
         <li><strong>No training.</strong> Neither Groq nor Cloudflare uses this data to train its models.</li>
         <li><strong>No retention.</strong> Zero data retention is turned on in our Groq account. Cloudflare Workers AI does not keep what we send, or the answer, after the request is finished.</li>
         <li><strong>Reported answers.</strong> If you report an AI answer, we save it for review, as described above.</li>
@@ -111,7 +111,7 @@
       <ul>
         <li><strong>Supabase:</strong> sign-in and storage for the account data listed above</li>
         <li><strong>Groq:</strong> AI answers, only after you allow it</li>
-        <li><strong>Cloudflare Workers AI:</strong> backup for AI answers, used only when Groq is unavailable and only after you allow it</li>
+        <li><strong>Cloudflare Workers AI:</strong> AI answers when Groq is busy or unavailable, only after you allow it</li>
         <li><strong>Apple and Google:</strong> subscriptions and payments through the App Store and Google Play</li>
         <li><strong>RevenueCat:</strong> keeps track of your subscription status, using your account ID</li>
         <li><strong>Weather, water and map services</strong> (NOAA National Weather Service, USGS and Esri maps) and <strong>Google Fonts</strong>: the app asks them for lake data, map tiles and fonts. Like any website, they can see your device's internet address. These requests do not include your email or account.</li>
