@@ -87,15 +87,12 @@
       <h2>Uncle Slab and other AI features</h2>
       <p>Uncle Slab and other AI features use <strong>Groq</strong> for answers.
         <strong>Cloudflare Workers AI</strong> may be used as a backup when enabled
-        and Groq is unavailable. When Claude is enabled and selected for Uncle Slab,
-        <strong>Anthropic</strong> may answer; Groq and Cloudflare can answer when
-        Claude is unavailable.</p>
+        and Groq is unavailable. We do not use any other outside AI service in 1.0.</p>
       <ul>
         <li><strong>You choose first.</strong> The app asks permission before sending
-          information to these AI providers. Consent screens name the services.
-          When Claude is enabled, the Uncle Slab screen also names Anthropic.
-          You can withdraw permission in Profile. New AI requests won't be sent
-          unless you allow them again.</li>
+          information to Groq or Cloudflare Workers AI. The consent screen names both
+          services. You can withdraw permission in Profile. New AI requests won't be
+          sent unless you allow them again.</li>
         <li><strong>What is sent.</strong> The provider answering may receive your
           question and recent messages, plus context about the lake and current
           conditions. Your fishing profile and learned notes may also be sent when
@@ -104,14 +101,13 @@
           recent messages may contain details you choose to type, including private
           details.</li>
         <li><strong>Provider data practices.</strong> See
-          <a href="https://console.groq.com/docs/your-data">Groq data documentation</a>,
-          <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">Cloudflare Workers AI data usage</a>,
-          and <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention">Anthropic API data retention</a>.
+          <a href="https://console.groq.com/docs/your-data">Groq data documentation</a>
+          and <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">Cloudflare Workers AI data usage</a>.
           Each provider describes its handling and exceptions there.</li>
         <li><strong>Provider retention.</strong> Groq says it may temporarily log
           inputs and outputs to troubleshoot reliability or investigate abuse, for
           up to 30 days unless the law requires longer. See the documentation above
-          for Cloudflare and Anthropic retention and exceptions.</li>
+          for Cloudflare Workers AI retention and exceptions.</li>
         <li><strong>Reported answers.</strong> If you report an AI answer, we save
           it for review, as described above.</li>
       </ul>
@@ -133,7 +129,7 @@
       <ul>
         <li><strong>Supabase:</strong> sign-in and storage for the account data listed above</li>
         <li><strong>Groq:</strong> AI answers, only after you allow it</li>
-      <li><strong>Cloudflare Workers AI:</strong> a possible backup for AI answers when enabled and Groq is unavailable, only after you allow it</li>
+        <li><strong>Cloudflare Workers AI:</strong> a possible backup for AI answers when enabled and Groq is unavailable, only after you allow it</li>
         <li><strong>Apple and Google:</strong> subscriptions and payments through the App Store and Google Play</li>
         <li><strong>RevenueCat:</strong> keeps track of your subscription status, using your account ID</li>
         <li><strong>Weather, water and map services</strong> (NOAA National Weather Service, USGS and Esri maps) and <strong>Google Fonts</strong>: the app asks them for lake data, map tiles and fonts. Like any website, they can see your device's internet address. These requests do not include your email or account.</li>
