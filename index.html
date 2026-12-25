@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SlabHaul: The Crappie Fishing Intelligence App</title>
-  <meta name="description" content="Fish attractor maps, weather forecasts where available, and tools built for crappie anglers.">
+  <meta name="description" content="Verified fish attractor maps, private-by-default My Spots waypoints, lake access advisories, and tools built for crappie anglers.">
   <meta name="keywords" content="crappie fishing app, crappie fishing, slab fishing, fish attractor locations, brush pile locations, thermocline fishing, spider rigging, crappie intelligence">
   <link rel="canonical" href="https://slabhaul.ai">
 
   <!-- Open Graph -->
   <meta property="og:title" content="SlabHaul: The Crappie Fishing Intelligence App">
-  <meta property="og:description" content="Find published fish attractors, check available forecasts, and log your crappie trips.">
+  <meta property="og:description" content="Find verified fish attractors, save private My Spots waypoints, check lake access advisories, and plan your crappie trips.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://slabhaul.ai">
   <meta property="og:image" content="https://slabhaul.ai/assets/images/og-image.png">
@@ -201,11 +201,11 @@
     <div class="max-w-6xl mx-auto px-6">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center">
         <div class="fade-up">
-          <div class="font-serif text-3xl md:text-4xl font-bold text-copper mb-1">130+</div>
+          <div class="font-serif text-3xl md:text-4xl font-bold text-copper mb-1">153</div>
           <div class="text-stone-50/60 text-sm font-medium">Lakes Covered</div>
         </div>
         <div class="fade-up">
-          <div class="font-serif text-3xl md:text-4xl font-bold text-copper mb-1">700+</div>
+          <div class="font-serif text-3xl md:text-4xl font-bold text-copper mb-1">737</div>
           <div class="text-stone-50/60 text-sm font-medium">Verified Attractors</div>
         </div>
         <div class="fade-up">
@@ -242,7 +242,7 @@
           </div>
           <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Attractor Map</h3>
           <p class="text-slate leading-relaxed text-sm">
-            GPS coordinates for brush piles, stake beds, PVC trees, and pallets. Browse published locations and filter them by type.
+            737 verified public attractors with agency attribution: 717 ODWC attractors across 22 Oklahoma lakes and 20 FWC attractors across 5 Florida lakes. Browse published locations and filter them by type.
           </p>
         </div>
 
@@ -264,7 +264,7 @@
           </div>
           <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Lake Conditions</h3>
           <p class="text-slate leading-relaxed text-sm">
-            Real-time water levels vs. normal pool elevation, USGS stream gauge data, and generation schedules from TVA and Army Corps dams.
+            Real-time water levels with a normal-pool elevation delta you can read at a glance, USGS stream gauge data, and generation schedules from TVA and Army Corps dams. Verified lake access and drawdown advisories help you avoid a wasted drive.
           </p>
         </div>
 
@@ -300,6 +300,28 @@
             Physics-based depth calculator for spider rigging. Input sinker weight, line length, boat speed, and line type to hit the exact depth zone.
           </p>
         </div>
+
+        <!-- My Spots (Private) -->
+        <div class="fade-up card-hover bg-white rounded-2xl p-8 border border-stone-900/5">
+          <div class="w-10 h-10 bg-sage/15 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">My Spots (Private)</h3>
+          <p class="text-slate leading-relaxed text-sm">
+            Log your own brush piles, stake beds, and channel edges, or import GPX and KML waypoints from Garmin, Humminbird, or Lowrance. Private by default, with no obligation to share.
+          </p>
+        </div>
+
+        <!-- Today's Crappie Gameplan -->
+        <div class="fade-up card-hover bg-white rounded-2xl p-8 border border-stone-900/5">
+          <div class="w-10 h-10 bg-copper/10 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-copper" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Today's Crappie Gameplan</h3>
+          <p class="text-slate leading-relaxed text-sm">
+            A daily plan for your lake built from current conditions, with 1-tap Share that copies a plain-text summary so you can send it to your fishing buddy.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -313,7 +335,7 @@
           <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">Attractor Map</p>
           <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">Find published fish attractors</h2>
           <p class="text-slate text-base leading-relaxed mb-8">
-            Access GPS coordinates for fish attractors across multiple lakes, with data sourced directly from state wildlife agencies. Filter by type, get turn-by-turn navigation, and fish the structure that holds slabs.
+            See 737 verified public fish attractors with agency attribution: 717 from the Oklahoma Department of Wildlife Conservation (ODWC) across 22 Oklahoma lakes, and 20 public-domain attractors from the Florida Fish and Wildlife Conservation Commission (FWC) across 5 Florida lakes. Filter by type, get turn-by-turn navigation, and fish the structure that holds slabs.
           </p>
           <ul class="space-y-3">
             <li class="flex items-start gap-3 text-sm text-stone-900">
@@ -326,7 +348,7 @@
             </li>
             <li class="flex items-start gap-3 text-sm text-stone-900">
               <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-              Sourced from state wildlife agencies
+              Sourced from rights-cleared state wildlife agencies
             </li>
             <li class="flex items-start gap-3 text-sm text-stone-900">
               <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
@@ -575,6 +597,45 @@
     </div>
   </section>
 
+  <!-- ============================== MY SPOTS: PRIVATE WAYPOINTS ============================== -->
+  <section id="my-spots" class="py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
+        <div>
+          <p class="text-copper font-medium text-sm tracking-widest uppercase mb-4">My Spots</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-stone-900 mb-6">Your spots. Private by default.</h2>
+          <p class="text-slate text-base leading-relaxed mb-8">
+            Every serious crappie angler keeps a few spots to themselves. My Spots lets you log your own brush piles, stake beds, standing timber, channel edges, and bridge pilings on every bundled lake, and bring in the waypoints you already trust.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-sm text-stone-900">
+              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Log a spot from the map center or typed coordinates, with optional depth and notes
+            </li>
+            <li class="flex items-start gap-3 text-sm text-stone-900">
+              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Import GPX and KML waypoints from Garmin, Humminbird, or Lowrance
+            </li>
+            <li class="flex items-start gap-3 text-sm text-stone-900">
+              <svg class="w-4 h-4 text-sage flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Works on every bundled lake, in every state
+            </li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-stone-900/5 shadow-lg">
+          <div class="w-12 h-12 bg-sage/15 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-stone-900 mb-3">Private by default</h3>
+          <p class="text-slate text-base leading-relaxed">
+            There is no obligation to share your spots. If you want to keep them private, they stay private. Private waypoints stay on your device and are never shown to other anglers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
   <!-- ============================== HOW IT WORKS ============================== -->
   <section id="how-it-works" class="py-24 md:py-32 bg-white">
     <div class="max-w-6xl mx-auto px-6">
@@ -631,7 +692,7 @@
           Growing Lake Coverage
         </h2>
         <p class="fade-up text-slate text-lg">
-          Explore lakes with published attractors and check what data is available for each water.
+          SlabHaul bundles 153 lakes across the crappie belt. Verified public attractors are bundled for Oklahoma and Florida lakes, and My Spots private waypoints work on every lake.
         </p>
       </div>
 
@@ -665,7 +726,7 @@
           </div>
         </div>
       </div>
-      <p class="fade-up text-center text-slate text-sm">Attractor and gauge coverage varies by lake.</p>
+      <p class="fade-up text-center text-slate text-sm">737 verified public attractors in all: 717 ODWC attractors across 22 Oklahoma lakes and 20 FWC attractors across 5 Florida lakes (Lake Tohopekaliga, Lake Okeechobee, Lake Talquin, Lake Istokpoga, and Lochloosa Lake). Attractor and gauge coverage varies by lake.</p>
     </div>
   </section>
 
@@ -823,7 +884,7 @@
             <svg :class="{ 'rotate-180': faqOpen === 2 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 2">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Our attractor data comes from rights-cleared state wildlife agency sources. SlabHaul currently includes 717 verified ODWC fish attractors across 22 Oklahoma lakes, plus official AGFC attractor map links for Arkansas lakes. Additional state agency datasets are added as permissions clear.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Our attractor data comes from rights-cleared state wildlife agency sources. SlabHaul currently includes 737 verified public attractors with agency attribution: 717 ODWC fish attractors across 22 Oklahoma lakes and 20 FWC public-domain fish attractors across 5 Florida lakes (Lake Tohopekaliga, Lake Okeechobee, Lake Talquin, Lake Istokpoga, and Lochloosa Lake), plus official AGFC attractor map links for Arkansas lakes. Additional state agency datasets are added as permissions clear.</p>
           </div>
         </div>
 
@@ -834,7 +895,7 @@
             <svg :class="{ 'rotate-180': faqOpen === 3 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="faqOpen === 3">
-            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">SlabHaul covers 131 lakes with weather, solunar, and water conditions, plus 717 verified fish attractors across 22 Oklahoma lakes sourced from ODWC, official AGFC attractor map links for Arkansas lakes, and additional state agency datasets in review.</p>
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">SlabHaul bundles 153 lakes with weather, solunar, and water conditions, plus 737 verified public attractors: 717 ODWC fish attractors across 22 Oklahoma lakes and 20 FWC public-domain fish attractors across 5 Florida lakes, official AGFC attractor map links for Arkansas lakes, and additional state agency datasets in review.</p>
           </div>
         </div>
 
@@ -879,6 +940,17 @@
           </button>
           <div x-show="faqOpen === 7">
             <p class="px-7 pb-6 text-slate text-sm leading-relaxed">$8.99 per month or $59.99 per year, with a 7-day free trial. Your subscription renews automatically until you cancel. Cancel anytime in the App Store or Google Play.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 8 -->
+        <div class="fade-up bg-stone-100 rounded-2xl border border-stone-900/5 overflow-hidden">
+          <button @click="faqOpen === 8 ? faqOpen = null : faqOpen = 8" class="w-full flex items-center justify-between px-7 py-5 text-left">
+            <span class="font-serif font-bold text-stone-900">Are my saved spots private?</span>
+            <svg :class="{ 'rotate-180': faqOpen === 8 }" class="w-4 h-4 text-slate flex-shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div x-show="faqOpen === 8">
+            <p class="px-7 pb-6 text-slate text-sm leading-relaxed">Yes. My Spots is private by default. There is no obligation to share your spots, and if you want to keep them private, you can. Private waypoints, including GPX and KML waypoints imported from Garmin, Humminbird, or Lowrance, stay on your device and are never shown to other anglers.</p>
           </div>
         </div>
       </div>
