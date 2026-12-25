@@ -85,13 +85,31 @@
       <p>When community reports are enabled, other anglers see the bait, catch count, lake and general area you choose. They cannot see coordinates, your identity, or your private notes. We screen notes for coordinates and map links. You can sign in and view your private report.</p>
 
       <h2>Uncle Slab and other AI features</h2>
-      <p>Uncle Slab and every other AI feature in SlabHaul use two outside AI services. <strong>Groq</strong> answers. <strong>Cloudflare Workers AI</strong> is the backup and answers only when Groq is unavailable. We do not use any other AI service.</p>
+      <p>Uncle Slab and other AI features use <strong>Groq</strong> for answers.
+        <strong>Cloudflare Workers AI</strong> may be used as a backup when enabled
+        and Groq is unavailable. We do not use any other outside AI service in 1.0.</p>
       <ul>
-        <li><strong>You choose first.</strong> Nothing is sent to Groq or Cloudflare until you allow it on a one-time consent screen that names both. You can withdraw consent any time in Profile. After that, nothing more is sent.</li>
-        <li><strong>What is sent.</strong> The same thing goes to Groq, or to Cloudflare when it is the backup. Your question and the recent messages in that conversation, plus context about the lake and current conditions. To personalize answers, your fishing profile and learned notes may also be sent. This is covered by the same one-time AI permission, which you can withdraw in Profile. If you ask for a trip summary, trip insights or a trip plan, the trip and catch details needed for that answer are sent. Your name, email and GPS location are not sent.</li>
-        <li><strong>No training.</strong> Neither Groq nor Cloudflare uses this data to train its models.</li>
-        <li><strong>No retention.</strong> Zero data retention is turned on in our Groq account. Cloudflare Workers AI does not keep what we send, or the answer, after the request is finished.</li>
-        <li><strong>Reported answers.</strong> If you report an AI answer, we save it for review, as described above.</li>
+        <li><strong>You choose first.</strong> The app asks permission before sending
+          information to Groq or Cloudflare Workers AI. The consent screen names both
+          services. You can withdraw permission in Profile. New AI requests won't be
+          sent unless you allow them again.</li>
+        <li><strong>What is sent.</strong> The provider answering may receive your
+          question and recent messages, plus context about the lake and current
+          conditions. Your fishing profile and learned notes may also be sent when
+          personalization is on. For a trip summary, insights or plan, the trip
+          and catch details needed for that answer are sent. Your question and
+          recent messages may contain details you choose to type, including private
+          details.</li>
+        <li><strong>Provider data practices.</strong> See
+          <a href="https://console.groq.com/docs/your-data">Groq data documentation</a>
+          and <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">Cloudflare Workers AI data usage</a>.
+          Each provider describes its handling and exceptions there.</li>
+        <li><strong>Provider retention.</strong> Groq says it may temporarily log
+          inputs and outputs to troubleshoot reliability or investigate abuse, for
+          up to 30 days unless the law requires longer. See the documentation above
+          for Cloudflare Workers AI retention and exceptions.</li>
+        <li><strong>Reported answers.</strong> If you report an AI answer, we save
+          it for review, as described above.</li>
       </ul>
       <p>AI answers are for information only and can be wrong. See our <a href="/terms">Terms of Service</a>.</p>
 
@@ -111,7 +129,7 @@
       <ul>
         <li><strong>Supabase:</strong> sign-in and storage for the account data listed above</li>
         <li><strong>Groq:</strong> AI answers, only after you allow it</li>
-        <li><strong>Cloudflare Workers AI:</strong> backup for AI answers, used only when Groq is unavailable and only after you allow it</li>
+        <li><strong>Cloudflare Workers AI:</strong> a possible backup for AI answers when enabled and Groq is unavailable, only after you allow it</li>
         <li><strong>Apple and Google:</strong> subscriptions and payments through the App Store and Google Play</li>
         <li><strong>RevenueCat:</strong> keeps track of your subscription status, using your account ID</li>
         <li><strong>Weather, water and map services</strong> (NOAA National Weather Service, USGS and Esri maps) and <strong>Google Fonts</strong>: the app asks them for lake data, map tiles and fonts. Like any website, they can see your device's internet address. These requests do not include your email or account.</li>
