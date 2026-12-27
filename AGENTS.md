@@ -1,128 +1,32 @@
-# AGENTS.md
+# SlabHaul landing site
 
-This file is read automatically by Codex (and other coding agents) at the start of every session in this repository. Treat it as standing orders. Do not violate these rules without an explicit override from the repository owner in the active session.
+Static marketing site for slabhaul.ai, owned by M.O. Eckel III, Velocity Venture Holdings LLC. Hosted on Cloudflare Pages. The Flutter app lives in the sibling `velocity-venture/slabhaul` repository; its domain is slabhaulapp.com.
 
-Repository owner: M.O. Eckel III, Velocity Venture Holdings LLC.
-Project: SlabHaul (Flutter app at this repo) and slabhaul-landing (sibling repo).
-Stack: Flutter, Dart, Supabase (Postgres, Edge Functions, Storage), Cloudflare Pages for the landing site, Doppler for secrets.
+## Start and finish
+1. Confirm the requested task and work on one track per session. Before writing code, propose a 3 to 7 step plan and wait for approval. Ask M.O. when unclear.
+2. Install dependencies with `npm ci` if needed. Run `npm run check` before finishing; it runs `scripts/write-public-config.mjs` and builds the Tailwind styles. Local builds need the public `SUPABASE_URL` and `SUPABASE_ANON_KEY` environment variables.
+3. Branch from latest `main` as `feature/<track-letter>-<short-kebab>`; rebase if `main` advances. Use conventional commits and one logical change per PR. Open PRs only. Never push to or merge into `main`, including overnight. Approved PRs are squash-merged.
+4. Include build results and manual checks in the PR, plus screenshots or short clips for UI changes. Do not delete or weaken checks to make them pass. Log out-of-scope problems in `OVERNIGHT-LOG.md` under "Deferred findings." At the end of an overnight session, record the date, branch, work shipped, deferred work, blockers, and next steps there.
 
----
-
-## 1. First steps for every session
-
-1. Read this file in full.
-2. Read `docs/codex/MASTER_PLAN.md`.
-3. Read `AUDIT.md` (the production-readiness audit dated 2026-04-26).
-4. Identify which track from MASTER_PLAN.md is the current mission. If the user has not stated one, ask before writing code.
-5. Before writing code, propose a 3 to 7 step plan in chat and wait for approval.
-6. Confirm you can build clean: `doppler run -- flutter pub get && doppler run -- flutter analyze && doppler run -- flutter test`. If any of those fail and the failure is not part of the mission scope, stop and report.
-
----
-
-## 2. Mission discipline
-
-- One track per session. Do not slide into adjacent tracks even if the diff looks small.
-- If you discover a problem outside the current mission scope, log it in `OVERNIGHT-LOG.md` under "Deferred findings." Do not fix it in this session.
-- Reference findings by their AUDIT.md ID (F01, F02, etc.) in commit messages and PR descriptions.
-- No merges to `main`. Feature branches and PRs only.
-- Branch naming: `feature/<track-letter>-<short-kebab>`. Example: `feature/g-clean-build-foundation`.
-
----
-
-## 3. Locked product decisions
-
-These are not open questions. Do not propose alternatives unless explicitly asked.
-
-| Item | Value |
+## Where to look
+| Task | Read |
 |---|---|
-| Monthly price | `$8.99` |
-| Annual price | `$59.99` |
-| Free trial | 7 days |
-| Founding Angler tier | Deferred. Do not implement yet. |
-| Tournament Mode marketing claims | Removed from copy. The local toggle remains in code as a quiet AI-off switch but is not promoted as tournament-legal. Full Tournament Mode is parked for a later version. |
-| First launch posture | Android open beta, free during beta. Paid launch (RevenueCat, StoreKit) deferred 30 to 60 days. |
-| Canonical app domain | `slabhaulapp.com` |
-| Canonical marketing domain | `slabhaul.ai` |
-| Brand color, monetization, and copy source of truth | `docs/codex/MASTER_PLAN.md` section "Brand and copy invariants" |
+| Homepage and styling | `index.html`, `src/styles.css`, `tailwind.config.js`; generated CSS is `assets/css/styles.css` |
+| Brand and marketing copy | `docs/codex/MASTER_PLAN.md`, section 2 only; this April 2026 document is historical for pricing and launch posture |
+| Privacy and AI disclosures | `privacy.html`, `docs/anthropic-disclosure-handoff.md` |
+| Terms, community rules, account deletion, support | `terms.html`, `community-content.html`, `delete-account.html`, `support.html` |
+| Deployment and public configuration | `docs/ar13-cloudflare-public-config-redeploy.md`, `scripts/write-public-config.mjs`, `config.example.js` |
+| Domains, redirects, app links, search | `CNAME`, `_redirects`, `.well-known/assetlinks.json`, `sitemap.xml`, `robots.txt` |
+| Brand images | `assets/images/` |
 
-If you find any other price, any other trial length, or any tournament-legal marketing claim anywhere in the codebase, treat it as a defect and fix it as part of the current track if it falls in scope, or log it for the next track if it does not.
+## Guardrails
+These rules require an explicit override from M.O. in the active session. Current decisions in `DECISIONS.md` on the main branch of `velocity-venture/slabhaul` supersede older documents here.
+- **Product claims:** Paid launch is February 1, 2027, at $8.99/month or $59.99/year with a 7-day free trial. Do not advertise Founding Angler or promote Tournament Mode. Never claim SlabHaul is tournament-legal. Use only verified product claims.
+- **Deployment:** Cloudflare Pages project `slabhaul-landing` deploys production from `main`, building with `npm run build` and serving the repository root. Do not trigger production deployments or change Cloudflare settings without M.O.'s approval.
+- **Secrets:** Cloudflare Pages supplies public Supabase values during production builds. Get local credentials from the approved secret store; never put service-role keys in browser code. Do not hardcode the Supabase project ref. Never print or commit secrets, `.env` files, or the generated runtime configuration file. If a secret appears in code or a committed file, stop, report it, and do not push.
+- **Privacy:** Keep exact user locations private. Public bait reports show only a lake and a general area, without coordinates. Use Supabase PKCE or a one-time exchange code for auth handoff between the two domains. Update privacy disclosures and require fresh consent before introducing a new AI provider.
+- **Scope:** Work only on this site and relevant SlabHaul references. Keep court and confidential information out. Stop and ask before touching or referencing unrelated projects, including BenchBook.AI, The BenchMark Standard, FlightForge, Walk With HIM, Sayada.ai, WarrantWorks TN, Tipton County court projects, and Open Brain.
+- **Permissions:** Use `--dangerously-skip-permissions` only for an overnight session that M.O. explicitly started.
+- **Writing:** Use short, direct American English and an energetic angler-to-angler tone. No em dashes, filler, or emojis in code comments, commits, PRs, or published copy; emojis are allowed in `OVERNIGHT-LOG.md` and chat.
 
----
-
-## 4. House rules for all written output
-
-These apply to code comments, commit messages, PR descriptions, README updates, marketing copy edits, and any document Codex writes that a human will read.
-
-1. **No em dashes anywhere.** Use commas, semicolons, colons, periods, or parentheses instead. This rule is absolute.
-2. American English spelling.
-3. No "AI tells." Avoid: "I'd be happy to," "Certainly!", "It's important to note that," "Let's dive in," "delve," and similar conversational filler. Write like an engineer briefing a peer.
-4. No emojis in commit messages, PR titles, code comments, or production copy. Emojis allowed in `OVERNIGHT-LOG.md` and chat-only banter.
-5. Sentences in user-facing copy stay short. Active voice.
-6. When writing for the marketing site (slabhaul-landing), match the existing tone. Energetic, direct, angler-to-angler. Do not invent new product claims; copy edits ship from the audit-truthful list only.
-
----
-
-## 5. Branch, commit, and PR policy
-
-- Branch from latest `main`. Rebase, do not merge, if `main` advances during the session.
-- Conventional commits. Examples: `fix(F02): remove .env from pubspec assets`, `refactor(F10): consolidate networking onto dio`, `feat(F01): wire RevenueCat purchase flow`.
-- Each PR closes one track or one logical sub-track. PR description must include:
-  - List of finding IDs closed, each with a one-line "what changed."
-  - List of finding IDs deferred to follow-up tracks.
-  - Test evidence: `flutter analyze` issue count delta, `flutter test` results, manual smoke-test notes if relevant.
-  - Screenshots or short clips for any UI change.
-- Squash-merge when approved. Keep `main` history readable.
-
----
-
-## 6. Secrets, environments, and config
-
-- Doppler is the secrets manager. Project names: `slabhaul`, `slabhaul-landing`.
-- Configs are exactly: `dev`, `dev_personal`, `stg`, `prd`. Never `prod`. Never `production`.
-- Run dev with `doppler run -- ...`. Do not commit `.env` files. Do not list `.env` as a Flutter asset (this is finding F02).
-- API keys, Supabase service-role keys, RevenueCat keys, OpenAI/Anthropic/Google keys all flow through Doppler. If you find one in code or in a committed file, stop and report immediately. Do not push.
-- Supabase project ref for SlabHaul: see Doppler. Do not hardcode.
-
----
-
-## 7. Long-running and overnight sessions
-
-- `--dangerously-skip-permissions` is permitted for overnight sessions only when the user has explicitly started one.
-- At the end of every overnight session, write or update `OVERNIGHT-LOG.md` at repo root with:
-  - Date, branch name, mission track.
-  - What shipped (commits, PRs).
-  - What was deferred and why.
-  - What blocked you.
-  - Suggested next mission.
-- Never push to `main` overnight. Open PRs only.
-
----
-
-## 8. Testing minimums
-
-- A track is not done until `flutter test` passes from a clean checkout.
-- Analyzer warning count must not increase. Track each track's baseline at the start of the session and report the ending count.
-- For tracks that touch domain logic (Match-the-Hatch, spider rig calculator, attractor importer, paywall entitlements), add or extend golden/fixture tests. The audit (section 15) lists the highest-leverage targets.
-- Do not delete failing tests to make the suite green. Skip with `@Skip('reason and follow-up issue')` and log it.
-
----
-
-## 9. Out of scope, always
-
-The following are unrelated projects under the same VVH umbrella. Do not touch them, reference them in commits, or mix concerns:
-
-- BenchBook.AI
-- The BenchMark Standard
-- FlightForge
-- Walk With HIM (Mission: Mark 16:15, LLC)
-- Sayada.ai and WarrantWorks TN
-- Tipton County court projects (`tiptoncourts.com`, probation app)
-- Open Brain platform
-
-If a user request seems to cross into one of these in a SlabHaul session, stop and ask.
-
----
-
-## 10. When in doubt
-
-Ask before acting. A 30-second clarifying question beats a 3-hour rewrite.
+Changing this file requires M.O.'s approval.
